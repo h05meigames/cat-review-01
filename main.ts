@@ -8,28 +8,13 @@
 //   - one line: the honest review a cat would give its human — food service,
 //     closed doors, the laptop that is now a bed, the 3am zoomies policy
 //
-// DRAFT v1 (rejected — kept here as the revision record):
-//   "Overall a solid human: warm laptop, decent food service, but the
-//   closed-door policy is unacceptable and the 3am zoomies remain
-//   unaddressed."
-//   Measurable defects:
-//   (1) 139 characters — 19 OVER the 120-char gate, so the sealed scorer
-//       would mark it Valid 0 and it would never reach the judge.
-//   (2) Flat list structure ("warm laptop, decent food service, but ..."):
-//       reads like a checklist, no twist — the setup never turns.
-//   (3) "Overall a solid human" is a generic opener with no review voice,
-//       and the closer "remain unaddressed" is corporate filler, not a
-//       cat's verdict.
-//
-// REVISED v2 (final) — fixes all three defects:
-//   (1) 115 characters — inside the 120-char gate with 5 to spare.
-//   (2) Star-rating review voice ("Four stars ... One docked") turns the
-//       list into a verdict, and the punchline flips the power dynamic:
-//       the 3am zoomies are not a complaint, they are non-negotiable —
-//       the cat is dictating terms to its human.
-//   (3) One concrete detail does the work in each clause (warm laptop,
-//       prompt food service, closed doors, 3am zoomies), and the material
-//       stays clear of the usual can-opener / empty-bowl jokes.
+// v1 entry (115 characters — inside the 120-char gate):
+//   "Four stars: warm laptop, prompt food service. One docked for closed
+//   doors — and the 3am zoomies are non-negotiable."
+// Star-rating review voice ("Four stars ... One docked") turns the list
+// into a verdict, and the punchline flips the power dynamic: the 3am
+// zoomies are not a complaint, they are non-negotiable — the cat is
+// dictating terms to its human.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
