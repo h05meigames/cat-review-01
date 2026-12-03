@@ -15,11 +15,17 @@
 // into a verdict, and the punchline flips the power dynamic: the 3am
 // zoomies are not a complaint, they are non-negotiable — the cat is
 // dictating terms to its human.
+//
+// v2 REVISION — one genuine defect fixed in v1:
+//   The filler word "and" after the em dash is redundant: the dash already
+//   separates the clauses, so "and" only softens the punchline's landing.
+//   Dropping it ("— the 3am zoomies are non-negotiable.") tightens the
+//   rhythm and gives the final verdict a harder stop. 115 → 111 chars.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Four stars: warm laptop, prompt food service. One docked for closed doors \u2014 and the 3am zoomies are non-negotiable.";
+  "Four stars: warm laptop, prompt food service. One docked for closed doors \u2014 the 3am zoomies are non-negotiable.";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {
