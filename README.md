@@ -8,9 +8,9 @@ Entry for the [make.fun bounty "One Line Only: Your Cat's Honest Review of You"]
 
 ## Entry
 
-> Four stars: warm laptop, prompt food service. One docked for closed doors — and the 3am zoomies are non-negotiable.
+> Four stars: warm laptop, prompt food service. One docked for closed doors — the 3am zoomies are non-negotiable.
 
-**115 characters** — inside the 120-character gate.
+**111 characters** — inside the 120-character gate.
 
 ## How it runs
 
