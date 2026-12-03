@@ -15,11 +15,17 @@
 // into a verdict, and the punchline flips the power dynamic: the 3am
 // zoomies are not a complaint, they are non-negotiable — the cat is
 // dictating terms to its human.
+//
+// v2 REVISION — one genuine defect fixed in v1:
+//   The article "the" before "3am zoomies" is filler: the punchline's final
+//   clause is a verdict, not a description, so the bare noun phrase ("3am
+//   zoomies are non-negotiable.") hits harder and the rhythm after the em
+//   dash is tighter. Dropping it: 111 → 107 chars.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Four stars: warm laptop, prompt food service. One docked for closed doors \u2014 the 3am zoomies are non-negotiable.";
+  "Four stars: warm laptop, prompt food service. One docked for closed doors \u2014 3am zoomies are non-negotiable.";
 
 function selfCheck(text) {
   if (typeof text !== "string" || text.trim().length === 0) {
