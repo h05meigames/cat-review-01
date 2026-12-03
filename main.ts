@@ -8,19 +8,13 @@
 //   - one line: the honest review a cat would give its human — food service,
 //     closed doors, the laptop that is now a bed, the 3am zoomies policy
 //
-// v1 entry (115 characters — inside the 120-char gate):
+// v1 entry (111 characters — inside the 120-char gate):
 //   "Four stars: warm laptop, prompt food service. One docked for closed
-//   doors — and the 3am zoomies are non-negotiable."
+//   doors — the 3am zoomies are non-negotiable."
 // Star-rating review voice ("Four stars ... One docked") turns the list
 // into a verdict, and the punchline flips the power dynamic: the 3am
 // zoomies are not a complaint, they are non-negotiable — the cat is
 // dictating terms to its human.
-//
-// v2 REVISION — one genuine defect fixed in v1:
-//   The filler word "and" after the em dash is redundant: the dash already
-//   separates the clauses, so "and" only softens the punchline's landing.
-//   Dropping it ("— the 3am zoomies are non-negotiable.") tightens the
-//   rhythm and gives the final verdict a harder stop. 115 → 111 chars.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
